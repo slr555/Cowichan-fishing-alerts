@@ -333,7 +333,7 @@
     }
   ],
   "last_outlook": "2026-11-26",
-  "last_run": "2026-12-06T07:13:12.234094+00:00",
+  "last_run": "2026-12-06T19:28:56.984047+00:00",
   "regs": {
     "BC in-season changes": {
       "alerted": false,
@@ -350,7 +350,7 @@
       ]
     }
   },
-  "regs_checked_at": "2026-12-06T07:13:12.234094+00:00",
+  "regs_checked_at": "2026-12-06T19:28:56.984047+00:00",
   "season": {
     "fall_freshet": "2026-10-17T20:55:00+00:00",
     "key": 2026
@@ -358,7 +358,7 @@
   "tiers": {
     "chum": "POOR",
     "coho": "POOR",
-    "egg": "POOR",
+    "egg": "FAIR",
     "spring": "POOR",
     "steelhead": "POOR"
   }
