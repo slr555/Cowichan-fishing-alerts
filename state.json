@@ -8,16 +8,10 @@
     "coho": "2026-11-21T18:09:52.946672+00:00",
     "egg": "2026-11-22T06:29:40.631891+00:00"
   },
-  "heads": [],
+  "heads": [
+    "coho:window"
+  ],
   "history": [
-    {
-      "kinds": [
-        "closing"
-      ],
-      "priority": "2",
-      "t": "2026-11-13T06:24:35.981678+00:00",
-      "title": "Coho & Chum window closing"
-    },
     {
       "kinds": [
         "weekend"
@@ -330,10 +324,18 @@
       "priority": "3",
       "t": "2026-12-10T14:15:46.079198+00:00",
       "title": "Weekend: nothing worth the drive"
+    },
+    {
+      "kinds": [
+        "headsup"
+      ],
+      "priority": "3",
+      "t": "2026-12-11T14:51:35.944193+00:00",
+      "title": "Cowichan heads-up: Coho"
     }
   ],
   "last_outlook": "2026-12-10",
-  "last_run": "2026-12-11T04:40:56.828335+00:00",
+  "last_run": "2026-12-11T14:51:35.944193+00:00",
   "regs": {
     "BC in-season changes": {
       "alerted": false,
@@ -350,7 +352,7 @@
       ]
     }
   },
-  "regs_checked_at": "2026-12-11T04:40:56.828335+00:00",
+  "regs_checked_at": "2026-12-11T14:51:35.944193+00:00",
   "season": {
     "fall_freshet": "2026-10-17T20:55:00+00:00",
     "key": 2026
