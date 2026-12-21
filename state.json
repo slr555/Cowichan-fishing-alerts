@@ -14,14 +14,6 @@
   "history": [
     {
       "kinds": [
-        "weekend"
-      ],
-      "priority": "3",
-      "t": "2026-11-19T07:10:18.482814+00:00",
-      "title": "Weekend: nothing worth the drive"
-    },
-    {
-      "kinds": [
         "system"
       ],
       "priority": "2",
@@ -332,14 +324,22 @@
       "priority": "2",
       "t": "2026-12-20T04:43:59.430784+00:00",
       "title": "Cowichan daily: best is Winter steelhead 3.2"
+    },
+    {
+      "kinds": [
+        "daily"
+      ],
+      "priority": "2",
+      "t": "2026-12-21T05:15:26.539302+00:00",
+      "title": "Cowichan daily: best is Winter steelhead 3.0"
     }
   ],
   "last_outlook": "2026-12-17",
-  "last_run": "2026-12-20T16:17:23.677719+00:00",
+  "last_run": "2026-12-21T05:15:26.539302+00:00",
   "regs": {
     "BC in-season changes": {
       "alerted": false,
-      "fails": 0,
+      "fails": 1,
       "rows": [
         "Cowichan River | No fishing | July 4, 2025 to August 31, 2025"
       ]
@@ -352,7 +352,7 @@
       ]
     }
   },
-  "regs_checked_at": "2026-12-20T16:17:23.677719+00:00",
+  "regs_checked_at": "2026-12-21T05:15:26.539302+00:00",
   "season": {
     "fall_freshet": "2026-10-17T20:55:00+00:00",
     "key": 2026
