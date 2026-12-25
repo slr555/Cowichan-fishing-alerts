@@ -12,23 +12,6 @@
   "history": [
     {
       "kinds": [
-        "good"
-      ],
-      "priority": "4",
-      "t": "2026-11-22T06:29:40.631891+00:00",
-      "title": "Coho, Chum & Trout egg bite GOOD on the Cowichan"
-    },
-    {
-      "kinds": [
-        "closing",
-        "headsup"
-      ],
-      "priority": "3",
-      "t": "2026-11-23T07:20:49.646313+00:00",
-      "title": "Cowichan heads-up: Coho"
-    },
-    {
-      "kinds": [
         "system"
       ],
       "priority": "2",
@@ -330,10 +313,26 @@
       "priority": "2",
       "t": "2026-12-24T05:51:38.501398+00:00",
       "title": "Cowichan daily: best is Coho 4.5"
+    },
+    {
+      "kinds": [
+        "daily"
+      ],
+      "priority": "2",
+      "t": "2026-12-25T05:42:57.074505+00:00",
+      "title": "Cowichan daily: best is Winter steelhead 1.5"
+    },
+    {
+      "kinds": [
+        "weekend"
+      ],
+      "priority": "3",
+      "t": "2026-12-25T05:42:57.074505+00:00",
+      "title": "Weekend: nothing worth the drive"
     }
   ],
-  "last_outlook": "2026-12-17",
-  "last_run": "2026-12-24T17:54:26.708460+00:00",
+  "last_outlook": "2026-12-24",
+  "last_run": "2026-12-25T05:42:57.074505+00:00",
   "regs": {
     "BC in-season changes": {
       "alerted": false,
@@ -344,13 +343,13 @@
     },
     "DFO salmon table": {
       "alerted": false,
-      "fails": 1,
+      "fails": 0,
       "rows": [
         "66 Mile Trestle \u2192 Sandy Pool | All | Sep 1 to July 14 | Open for salmon catch and release"
       ]
     }
   },
-  "regs_checked_at": "2026-12-24T17:54:26.708460+00:00",
+  "regs_checked_at": "2026-12-25T05:42:57.074505+00:00",
   "season": {
     "fall_freshet": "2026-10-17T20:55:00+00:00",
     "key": 2026
