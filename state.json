@@ -8,16 +8,10 @@
     "coho": "2026-11-21T18:09:52.946672+00:00",
     "egg": "2026-11-22T06:29:40.631891+00:00"
   },
-  "heads": [],
+  "heads": [
+    "coho:window"
+  ],
   "history": [
-    {
-      "kinds": [
-        "daily"
-      ],
-      "priority": "2",
-      "t": "2026-11-28T07:32:14.067312+00:00",
-      "title": "Cowichan daily: best is Coho 2.0"
-    },
     {
       "kinds": [
         "daily"
@@ -329,14 +323,22 @@
       "priority": "2",
       "t": "2026-12-31T05:59:34.887692+00:00",
       "title": "Cowichan daily: best is Trout egg bite 2.0"
+    },
+    {
+      "kinds": [
+        "headsup"
+      ],
+      "priority": "3",
+      "t": "2026-12-31T18:58:06.804957+00:00",
+      "title": "Cowichan heads-up: Coho"
     }
   ],
   "last_outlook": "2026-12-24",
-  "last_run": "2026-12-31T05:59:34.887692+00:00",
+  "last_run": "2026-12-31T18:58:06.804957+00:00",
   "regs": {
     "BC in-season changes": {
       "alerted": false,
-      "fails": 1,
+      "fails": 2,
       "rows": [
         "Cowichan River | No fishing | July 4, 2025 to August 31, 2025"
       ]
@@ -349,7 +351,7 @@
       ]
     }
   },
-  "regs_checked_at": "2026-12-31T05:59:34.887692+00:00",
+  "regs_checked_at": "2026-12-31T18:58:06.804957+00:00",
   "season": {
     "fall_freshet": "2026-10-17T20:55:00+00:00",
     "key": 2026
